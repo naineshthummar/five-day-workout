@@ -19,6 +19,6 @@ An offline workout guide for the gym. Pick one of five training days, watch a li
 
 ## Design and implementation
 
-Built with HTML, CSS, and JavaScript and hosted on GitHub Pages. A service worker caches the guide for offline use. The layout adapts to phones, tablets, and desktops, with a compact view that looks best on iPhone.
+Built with HTML, CSS, and JavaScript and hosted on GitHub Pages. A service worker caches the guide for offline use. Designed for all mobile devices, with the best experience on iPhone. The layout also adapts to tablets and desktops.
 
 To run a local copy, serve the repository root with a static web server and open it on localhost. To use it at the gym, open the live demo online first and add it to your Home Screen.
